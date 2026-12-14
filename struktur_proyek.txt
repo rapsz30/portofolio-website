@@ -1,0 +1,36 @@
+STRUKTUR PROYEK: portofolio website
+Lokasi: D:\Coding\portofolio website
+======================================================================
+
+portofolio website/
+├── app
+│   ├── globals.css
+│   ├── layout.tsx
+│   └── page.tsx
+├── components
+│   ├── Corridor.tsx
+│   ├── Doorway.tsx
+│   ├── Floorplan.tsx
+│   ├── Hero.tsx
+│   ├── Plx.tsx
+│   ├── Room.tsx
+│   ├── SkillsStudio.tsx
+│   └── Tilt.tsx
+├── lib
+│   └── scroll.ts
+├── public
+│   ├── certs
+│   │   ├── cept.jpg
+│   │   ├── cybersecurity.jpg
+│   │   ├── data-science.jpg
+│   │   ├── data-viz.jpg
+│   │   ├── google-cloud.jpg
+│   │   └── web-programming.jpg
+│   └── rafi.jpg
+├── .gitignore
+├── next-env.d.ts
+├── next.config.mjs
+├── package.json
+├── pnpm-lock.yaml
+├── struktur_proyek.py
+└── tsconfig.json
