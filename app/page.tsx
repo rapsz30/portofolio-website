@@ -343,7 +343,7 @@ export default function Page() {
           <p className="eyebrow">Exit</p>
           <h2>Thanks for <em>visiting.</em><br />Let's talk.</h2>
           <p className="curator">The guestbook is open — leave a message, an offer, or just a hello.</p>
-          <a className="mail" href="mailto:rafihendryansyah26@gmail.com">rafihendryansyah26@gmail.com <span>↗</span></a>
+          <a className="mail" href="mailto:rafihendryansyah26@gmail.com">rafihendryansyah26@gmail.com <span>→</span></a>
           <ul className="socials">
             {socials.map(([label, href]) => (
               <li key={label}><a href={href} target="_blank" rel="noopener noreferrer">{label}<span>↗</span></a></li>
