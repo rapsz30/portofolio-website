@@ -286,6 +286,23 @@ export default function Page() {
               </article>
             </Tilt>
 
+            <Tilt className="reveal tr-cert" speed={0.04} rot={1} max={9}>
+              <article className="achv">
+                <div className="achv-inner">
+                  <span className="achv-kicker">Certificate of Achievement</span>
+                  <span className="achv-presented">proudly presented for</span>
+                  <h3>Best Hipster</h3>
+                  <span className="achv-rule" aria-hidden />
+                  <p>Hipster UI/UX Community · GDG on Campus UII</p>
+                  <div className="achv-foot">
+                    <span>Google Developer Groups on Campus</span>
+                    <span>2025</span>
+                  </div>
+                </div>
+                <div className="achv-seal" aria-hidden><span>GDG<br />oC</span></div>
+              </article>
+            </Tilt>
+
             <Tilt className="reveal tr-pub" speed={0.12} rot={1.5} max={8}>
               <article className="manuscript">
                 <div className="ms-head">
