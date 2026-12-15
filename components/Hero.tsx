@@ -46,7 +46,7 @@ export default function Hero() {
       <div className="entry-meta">
         <span>Solo Exhibition № 01</span>
         <span>Online Gallery · Open Daily</span>
-        <span>2022 — 2026</span>
+        <span>2020 — 2026</span>
       </div>
 
       <div className="stage">

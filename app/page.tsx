@@ -110,7 +110,7 @@ export default function Page() {
           <Plx className="wall-text" speed={0.1}>
             <p className="eyebrow">Artist Statement</p>
             <h2>I look for the <em>problem</em>, then fuss over its shape.</h2>
-            <p className="lead">I'm an Informatics student at UII, and when I look back at the whole collection, one thread keeps showing up. I like finding a real problem and then fussing over its shape until people can actually use it. Sometimes that shape is a health app, sometimes a public administration tool, sometimes a monitoring dashboard, and now and then a game, because a brain needs recess too.</p>
+            <p className="lead">I'm Mohamad Rafi Hendryansah, an Informatics student at UII who treats code as a medium and real problems as raw material. I'm drawn to the backend and system architecture, the hidden frame that keeps a work standing. Every piece here began as a small frustration. I sketched it, broke it, rebuilt it, and stopped only when someone could pick it up and use it. Some turned into health apps, others into public service tools and dashboards. The games are where my brain goes to play.</p>
             
             <dl className="facts">
               <div><dt>Studying at</dt><dd>UII</dd></div>
@@ -279,9 +279,9 @@ export default function Page() {
                 <div className="medal" aria-hidden><span>2<sup>nd</sup></span></div>
                 <div className="award-body">
                   <i className="acc-no">Award · 2026</i>
-                  <span className="award-kicker">Hackathon · Second Place</span>
-                  <h3>Angel Inovation Hackathon</h3>
-                  <p>Placed second among competing teams with a working product built inside the hackathon window.</p>
+                  <span className="award-kicker">Hackathon · Second Place, Artificial Intelligence Track</span>
+                  <h3>Angel Innovation Hackathon</h3>
+                  <p>Team StudentGateway placed second in the Artificial Intelligence track with a working product built inside the hackathon window.</p>
                 </div>
               </article>
             </Tilt>
@@ -289,7 +289,7 @@ export default function Page() {
             <Tilt className="reveal tr-pub" speed={0.12} rot={1.5} max={8}>
               <article className="manuscript">
                 <div className="ms-head">
-                  <span>Publication · Conference Paper</span>
+                  <span>Publication · International Conference Paper</span>
                   <span>2026</span>
                 </div>
                 <h3>From Standalone to Microservices: An Empirical Evaluation of Integrating Course, Micro-Credential, and Thesis Title Recommenders</h3>
