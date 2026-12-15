@@ -286,20 +286,44 @@ export default function Page() {
               </article>
             </Tilt>
 
-            <Tilt className="reveal tr-cert" speed={0.04} rot={1} max={9}>
+            <Tilt className="reveal tr-cert" speed={0.04} rot={1} max={8}>
               <article className="achv">
+                <div className="achv-gstrip" aria-hidden><i /><i /><i /><i /></div>
                 <div className="achv-inner">
-                  <span className="achv-kicker">Certificate of Achievement</span>
-                  <span className="achv-presented">proudly presented for</span>
-                  <h3>Best Hipster</h3>
-                  <span className="achv-rule" aria-hidden />
-                  <p>Hipster UI/UX Community · GDG on Campus UII</p>
+                  <div className="achv-top">
+                    <div className="achv-gdg">
+                      <svg viewBox="0 0 48 28" className="gdg-mark" aria-hidden>
+                        <path d="M16 4 4 14l12 10" stroke="#4285F4" strokeWidth="4.5" strokeLinecap="round" strokeLinejoin="round" fill="none" />
+                        <path d="M16 4 6 12.5" stroke="#EA4335" strokeWidth="4.5" strokeLinecap="round" fill="none" />
+                        <path d="M32 4 44 14 32 24" stroke="#34A853" strokeWidth="4.5" strokeLinecap="round" strokeLinejoin="round" fill="none" />
+                        <path d="M32 4 42 12.5" stroke="#FBBC05" strokeWidth="4.5" strokeLinecap="round" fill="none" />
+                      </svg>
+                      <div>
+                        <b>Google Developer Groups</b>
+                        <span>on Campus · UII</span>
+                      </div>
+                    </div>
+                    <span className="achv-year">2025</span>
+                  </div>
+
+                  <div className="achv-body">
+                    <span className="achv-kicker">Certificate of Achievement</span>
+                    <span className="achv-presented">Awarded to Mohamad Rafi Hendryansah for</span>
+                    <h3>Best Hipster</h3>
+                    <p>Hipster UI/UX Community · Visual &amp; Product Design Excellence</p>
+                  </div>
+
                   <div className="achv-foot">
-                    <span>Google Developer Groups on Campus</span>
-                    <span>2025</span>
+                    <div className="achv-sig">
+                      <i aria-hidden />
+                      <span>GDG on Campus UII · 2025</span>
+                    </div>
+                    <div className="achv-badge" aria-hidden>
+                      <span>★</span>
+                      <small>2025</small>
+                    </div>
                   </div>
                 </div>
-                <div className="achv-seal" aria-hidden><span>GDG<br />oC</span></div>
               </article>
             </Tilt>
 
@@ -351,7 +375,7 @@ export default function Page() {
           </ul>
           <div className="colophon">
             <span>© 2026 Rafi</span>
-            <span>Built with Next.js & 2 shots americano</span>
+            <span>Built with Next.js & 2 shots espresso</span>
             <a href="#entrance">Back to start ↑</a>
           </div>
         </div>

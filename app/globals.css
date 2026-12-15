@@ -545,35 +545,42 @@ em{font-family:var(--serif);font-style:italic;font-weight:400}
 .cf b{font-size:1.25rem;line-height:1.05}
 .cf span{white-space:nowrap}
 
-/* ---------- Room VIII: certificate of achievement (light green) ---------- */
+/* ---------- Room VIII: certificate of achievement (light green + Google GDG) ---------- */
 .trophy{grid-template-areas:"award pub" "cert pub" "s1 s2"}
 .tr-cert{grid-area:cert}
 .tr-seal-2{margin-left:0}
-.achv{position:relative;padding:14px;background:#d9efcf;color:#1f3a1c;
-  box-shadow:inset 0 0 0 1px rgba(31,58,28,.25),0 26px 50px rgba(0,0,0,.55)}
-.achv-inner{position:relative;padding:2rem 2.2rem 1.6rem;text-align:center;border:2px solid #5f9a52;outline:1px solid #5f9a52;outline-offset:-8px;
-  background:
-    radial-gradient(circle at 0 0,transparent 22px,transparent 0),
-    repeating-linear-gradient(45deg,rgba(95,154,82,.06) 0 2px,transparent 2px 10px),
-    linear-gradient(#e8f6e0,#d4ecc8)}
-.achv-inner::before,.achv-inner::after{content:"";position:absolute;width:28px;height:28px;border:2px solid #5f9a52}
-.achv-inner::before{top:14px;left:14px;border-right:0;border-bottom:0}
-.achv-inner::after{bottom:14px;right:14px;border-left:0;border-top:0}
-.achv-kicker{display:block;font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:#3d7a32;font-weight:500}
-.achv-presented{display:block;margin-top:.5rem;font-family:var(--serif);font-style:italic;font-size:1rem;color:#4f6e48}
-.achv h3{font-family:var(--serif);font-weight:400;font-size:clamp(2.4rem,4.2vw,3.6rem);line-height:1;margin:.3rem 0 .2rem;color:#1f3a1c}
-.tilt .achv h3{transform:translateZ(40px)}
-.achv-rule{display:block;width:120px;height:1px;margin:.7rem auto;background:#5f9a52;position:relative}
-.achv-rule::after{content:"";position:absolute;left:50%;top:50%;width:8px;height:8px;translate:-50% -50%;rotate:45deg;background:#5f9a52}
-.achv p{font-size:12px;color:#2f4f2a}
-.achv-foot{display:flex;justify-content:space-between;gap:1rem;margin-top:1.4rem;padding-top:.7rem;border-top:1px dashed rgba(31,58,28,.35);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:#4f6e48}
-.achv-seal{position:absolute;right:-18px;bottom:-18px;width:84px;aspect-ratio:1;display:grid;place-items:center;text-align:center;
-  font-family:var(--disp);font-weight:800;font-size:13px;line-height:1;color:#f1fbe9;
-  background:radial-gradient(circle at 35% 30%,#8fcf7c,#3d7a32 70%);
-  box-shadow:inset 0 0 0 4px rgba(255,255,255,.3),0 10px 20px rgba(0,0,0,.4);
-  clip-path:polygon(50% 0,61% 6%,74% 3%,80% 15%,93% 19%,93% 32%,100% 42%,95% 54%,99% 67%,89% 75%,86% 88%,73% 90%,63% 99%,50% 94%,37% 99%,27% 90%,14% 88%,11% 75%,1% 67%,5% 54%,0 42%,7% 32%,7% 19%,20% 15%,26% 3%,39% 6%)}
-.tilt .achv-seal{transform:translateZ(60px)}
+.achv{position:relative;overflow:hidden;padding:12px;background:#dcf0d6;color:#17341a;
+  box-shadow:inset 0 0 0 1px rgba(30,142,62,.25),0 28px 55px rgba(0,0,0,.55)}
+.achv-gstrip{position:absolute;top:0;left:0;right:0;height:4px;display:grid;grid-template-columns:repeat(4,1fr)}
+.achv-gstrip i:nth-child(1){background:#4285F4}
+.achv-gstrip i:nth-child(2){background:#EA4335}
+.achv-gstrip i:nth-child(3){background:#FBBC05}
+.achv-gstrip i:nth-child(4){background:#34A853}
+.achv-inner{position:relative;padding:1.8rem 2.2rem;border:1px solid rgba(30,142,62,.38);outline:1px solid rgba(30,142,62,.18);outline-offset:-6px;
+  background:radial-gradient(ellipse at 85% 15%,rgba(52,168,83,.14),transparent 55%),linear-gradient(160deg,#eef8eb,#dff1db)}
+.achv-top{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-bottom:1.1rem;border-bottom:1px solid rgba(30,142,62,.2)}
+.achv-gdg{display:flex;align-items:center;gap:.8rem}
+.gdg-mark{width:34px;height:20px;flex-shrink:0}
+.achv-gdg b{display:block;font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:.04em;color:#17341a;line-height:1.2}
+.achv-gdg span{display:block;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#3c6e42}
+.achv-year{font-size:10px;letter-spacing:.2em;padding:.25rem .7rem;border:1px solid rgba(30,142,62,.4);border-radius:99px;color:#1e8e3e;background:rgba(255,255,255,.5)}
+.achv-body{padding:1.5rem 0 1.2rem}
+.achv-kicker{display:block;font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:#1e8e3e;font-weight:500}
+.achv-presented{display:block;margin-top:.45rem;font-family:var(--serif);font-style:italic;font-size:1.05rem;color:#3f6343}
+.achv h3{font-family:var(--serif);font-weight:400;font-size:clamp(2.4rem,4.2vw,3.5rem);line-height:.98;margin:.35rem 0 .6rem;color:#132c16}
+.tilt .achv h3{transform:translateZ(38px)}
+.achv p{font-size:12px;color:#2f5233}
+.achv-foot{display:flex;justify-content:space-between;align-items:flex-end;gap:1rem;padding-top:.9rem;border-top:1px solid rgba(30,142,62,.18)}
+.achv-sig{display:grid;gap:.35rem}
+.achv-sig i{display:block;width:120px;height:1px;background:rgba(23,52,26,.45)}
+.achv-sig span{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#3f6343}
+.achv-badge{width:54px;height:54px;border-radius:50%;display:grid;place-content:center;text-align:center;flex-shrink:0;
+  background:radial-gradient(circle at 35% 30%,#5cc976,#1e8e3e 75%);color:#eef8eb;
+  box-shadow:inset 0 0 0 3px rgba(255,255,255,.35),0 8px 18px rgba(30,142,62,.35)}
+.achv-badge span{font-size:14px;line-height:1}
+.achv-badge small{font-size:9px;letter-spacing:.12em;margin-top:2px}
+.tilt .achv-badge{transform:translateZ(46px)}
 @media(max-width:900px){
   .trophy{grid-template-areas:"award" "cert" "pub" "s1" "s2"}
-  .achv-inner{padding:1.6rem 1.2rem 1.2rem}.achv-seal{right:-8px;bottom:-8px;width:64px;font-size:11px}
+  .achv-inner{padding:1.4rem 1.2rem}
 }
